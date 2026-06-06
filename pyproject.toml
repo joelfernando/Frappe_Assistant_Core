@@ -49,13 +49,13 @@ dependencies = [
     "python-multipart>=0.0.6",
     "httpx>=0.24.0",
     # File processing dependencies
-    "pypdf>=3.0.0",
+    "pypdf>=3.0.0,<=6.10.2",  # Upper-bounded to match frappe v16.19.0 pin; see FACPOC-PATCH.md
     "Pillow>=10.0.0",
     "python-docx>=0.8.11",
     "chardet>=5.1.0,<6.0.0",  # Compatible with frappe ~=5.1.0 requirement
     "pymupdf>=1.24.0",  # PDF page rendering for Ollama vision OCR
     "python-magic>=0.4.27",
-    "beautifulsoup4~=4.12.2",  # Compatible with frappe ~=4.12.2 requirement
+    "beautifulsoup4~=4.13.5",  # Matches frappe v16.19.0; FAC has no bs4 runtime usage; see FACPOC-PATCH.md
 ]
 
 [project.optional-dependencies]
